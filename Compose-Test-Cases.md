@@ -4,27 +4,9 @@ As is it very hard to compose your test cases from a combination of bot.hears / 
 See [Botium Wiki](https://github.com/codeforequity-at/botium-core/wiki/Botium-Scripting) for instructions how to compose the convo files.
 
 ## Capture & Replay Tools
-Especially with structured messages, it can become uncomfortable to write those conversation files manually. TestMyBot contains two emulators to support you with writing your conversation files:
+Especially with structured messages, it can become uncomfortable to write those conversation files manually. 
 
-### Browser Emulator
-The TestMyBot Browser Emulator provides a simple browser interface to record and organize your test cases, and to interact with your Chatbot.
-
-![TestMyBot IDE](docs/screenshots/ide_demo.png)
-
-Running it is simple:
-
-    $ node node_modules/testmybot/emulator-browser.js
-
-It will show all test cases from the ./spec/convo/-Folder and will write new conversations to this directory as well.
-
-### Console Emulator
-The TestMyBot Console Emulator is a basic command line interface to your Chatbot running within TestMyBot. You can record and save your conversation files.
-
-![TestMyBot Chat](docs/screenshots/chat.png)
-
-Installation and running it is simple:
-
-    $ node node_modules/testmybot/emulator-console.js
+You can use the [Botium emulators](https://github.com/codeforequity-at/botium-core/wiki/The-Botium-CLI) to support you with writing your conversation files.
 
 ## Running the conversation files
 
